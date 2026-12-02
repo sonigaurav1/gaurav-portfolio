@@ -55,11 +55,11 @@ const nextConfig: NextConfig = {
         key: 'Content-Security-Policy',
         value: [
           "default-src 'self'",
-          "script-src 'self' 'unsafe-eval' 'unsafe-inline'",
+          "script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com",
           "style-src 'self' 'unsafe-inline'",
           "img-src 'self' data: blob: https://picsum.photos https://gauravsonidev.com",
           "font-src 'self' data:",
-          "connect-src 'self' https://formsubmit.co",
+          "connect-src 'self' https://formsubmit.co https://cloudflareinsights.com",
           "frame-ancestors 'none'",
           "form-action 'self' https://formsubmit.co",
           "base-uri 'self'",
